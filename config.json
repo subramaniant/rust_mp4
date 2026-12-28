@@ -1,0 +1,23 @@
+{
+  "project": {
+    "name": "RustMP4Generator",
+    "version": "1.0.0"
+  },
+  "output": {
+    "filename": "output.mp4",
+    "format": "mp4"
+  },
+  "input": {
+    "source": "sample_data.json",
+    "directories": []
+  },
+  "settings": {
+    "quality": 0.95,
+    "duration": 8,
+    "compression": true
+  },
+  "metadata": {
+    "description": "MP4 file generator with JSON config",
+    "created": "2024-01-15"
+  }
+}

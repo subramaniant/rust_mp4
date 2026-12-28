@@ -1,0 +1,41 @@
+{
+  "scene": {
+    "background": "room",
+	"show_text": true,
+    "characters": {
+      "left": {
+        "name": "Alex",
+        "shirt_color": [100, 120, 210],
+        "hair_color": [55, 40, 35]
+      },
+      "right": {
+        "name": "Sam",
+        "shirt_color": [220, 85, 75],
+        "hair_color": [140, 65, 35]
+      }
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": "left",
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Hi Sam! Ready to build our Rust video?",
+      "expression": "happy"
+    },
+    {
+      "speaker": "right",
+      "start": 3.0,
+      "end": 6.0,
+      "text": "Yes! Streaming frames with Rayon is super fast.",
+      "expression": "excited"
+    },
+    {
+      "speaker": "left",
+      "start": 6.0,
+      "end": 8.0,
+      "text": "Let's render it to MP4 right now!",
+      "expression": "happy"
+    }
+  ]
+}
