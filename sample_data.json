@@ -1,41 +1,179 @@
 {
-  "scene": {
-    "background": "room",
-	"show_text": true,
-    "characters": {
-      "left": {
-        "name": "Alex",
-        "shirt_color": [100, 120, 210],
-        "hair_color": [55, 40, 35]
-      },
-      "right": {
-        "name": "Sam",
-        "shirt_color": [220, 85, 75],
-        "hair_color": [140, 65, 35]
-      }
+  "cast": {
+    "baby_mia": {
+      "name": "Mia",
+      "age": "baby",
+      "shirt_color": [255, 165, 200],
+      "hair_color": [120, 75, 40],
+      "skin_color": [250, 212, 185],
+      "hair_style": "short",
+      "hat": "beanie",
+      "glasses": false,
+      "voice": "female"
+    },
+    "kid_leo": {
+      "name": "Leo",
+      "age": "kid",
+      "shirt_color": [235, 155, 45],
+      "hair_color": [85, 55, 30],
+      "skin_color": [245, 200, 165],
+      "hair_style": "spiky",
+      "hat": "cap",
+      "glasses": false,
+      "voice": "male"
+    },
+    "teen_maya": {
+      "name": "Maya",
+      "age": "teen",
+      "shirt_color": [60, 175, 110],
+      "hair_color": [35, 30, 45],
+      "skin_color": [210, 155, 115],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": true,
+      "voice": "female"
+    },
+    "grandpa_sam": {
+      "name": "Grandpa Sam",
+      "age": "old",
+      "shirt_color": [110, 130, 165],
+      "hair_color": [225, 225, 232],
+      "skin_color": [235, 190, 155],
+      "hair_style": "bald",
+      "hat": "tophat",
+      "glasses": true,
+      "voice": "male"
     }
   },
-  "dialogue": [
+  "scenes": [
     {
-      "speaker": "left",
-      "start": 0.0,
-      "end": 2.8,
-      "text": "Hi Sam! Ready to build our Rust video?",
-      "expression": "happy"
+      "background": "room",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "grandpa_sam",
+          "action": "walking",
+          "text": "Aiyayo! Ellarum stop pannunga! En glasses-a kaanom!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "teen_maya",
+          "action": "standing",
+          "text": "Grandpa, adhu unga nose mela dhaan irukku, konjam touch panni paarunga!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "grandpa_sam",
+          "action": "standing",
+          "text": "Oh! Adhaan inaikku ellaam HD quality-la romba clear-a theriyudhu!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "kid_leo",
+          "action": "standing",
+          "text": "Sari, glasses kedachiduchu, aana en chocolate biscuit-a yaaru saaptadhu?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "baby_mia",
+          "action": "standing",
+          "text": "Goo goo! Naan illa paa! Adhu pakkathu veettu poonai!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "teen_maya",
+          "action": "standing",
+          "text": "Mia, vaai full-a chocolate vechikittu sema acting podura nee!",
+          "expression": "surprised"
+        }
+      ]
     },
     {
-      "speaker": "right",
-      "start": 3.0,
-      "end": 6.0,
-      "text": "Yes! Streaming frames with Rayon is super fast.",
-      "expression": "excited"
+      "background": "park",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "kid_leo",
+          "action": "running",
+          "text": "Hey Mia nillu! En last murukku packet-a thirudittu odura!",
+          "expression": "angry"
+        },
+        {
+          "speaker": "baby_mia",
+          "action": "running",
+          "text": "Ha ha! Mudinja pudichikko Leo anna, sema slow nee!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "grandpa_sam",
+          "action": "running",
+          "text": "Vali vidunga! Top hat superfast express ippo entry kodukkudhu!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "teen_maya",
+          "action": "walking",
+          "text": "Grandpa, neenga opposite side-la speed-a odingittu irukkeenga!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "grandpa_sam",
+          "action": "standing",
+          "text": "Theriyum maa! Anga paaru, kulfi ice vandi vandhurukku!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "kid_leo",
+          "action": "standing",
+          "text": "Murukku vendaam! Grandpa, enakkum oru kulfi vaangi kodunga!",
+          "expression": "excited"
+        }
+      ]
     },
     {
-      "speaker": "left",
-      "start": 6.0,
-      "end": 8.0,
-      "text": "Let's render it to MP4 right now!",
-      "expression": "happy"
+      "background": "night",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "teen_maya",
+          "action": "standing",
+          "text": "Kulfi party mudinjiduchu! Ellarum ippo thoonga ponga!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "kid_leo",
+          "action": "standing",
+          "text": "Enakku thookkame varala! Night full-a game vilayadalam vaa!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "grandpa_sam",
+          "action": "standing",
+          "text": "Naan ready paa! Morning varaikkum jolly-a... Zzzzzzz...",
+          "expression": "happy"
+        },
+        {
+          "speaker": "teen_maya",
+          "action": "standing",
+          "text": "Aiyayo! Grandpa top hat pottukitte ninnu thoongitaaru!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "kid_leo",
+          "action": "standing",
+          "text": "Idhu namma family-oda ultimate superpower pola irukke!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "baby_mia",
+          "action": "standing",
+          "text": "Goo goo ga ga! Kaalaila idli ready aana mattum enna ezhuppunga!",
+          "expression": "happy"
+        }
+      ]
     }
   ]
 }

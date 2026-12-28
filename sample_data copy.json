@@ -1,0 +1,135 @@
+{
+  "cast": {
+    "baby_mia": {
+      "name": "Mia",
+      "age": "baby",
+      "shirt_color": [255, 165, 200],
+      "hair_color": [120, 75, 40],
+      "skin_color": [250, 212, 185],
+      "hair_style": "short",
+      "hat": "beanie",
+      "glasses": false,
+      "voice": "female"
+    },
+    "kid_leo": {
+      "name": "Leo",
+      "age": "kid",
+      "shirt_color": [235, 155, 45],
+      "hair_color": [85, 55, 30],
+      "skin_color": [245, 200, 165],
+      "hair_style": "spiky",
+      "hat": "cap",
+      "glasses": false,
+      "voice": "male"
+    },
+    "teen_maya": {
+      "name": "Maya",
+      "age": "teen",
+      "shirt_color": [60, 175, 110],
+      "hair_color": [35, 30, 45],
+      "skin_color": [210, 155, 115],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": true,
+      "voice": "female"
+    },
+    "grandpa_sam": {
+      "name": "Grandpa Sam",
+      "age": "old",
+      "shirt_color": [110, 130, 165],
+      "hair_color": [225, 225, 232],
+      "skin_color": [235, 190, 155],
+      "hair_style": "bald",
+      "hat": "tophat",
+      "glasses": true,
+      "voice": "male"
+    }
+  },
+  "scenes": [
+    {
+      "background": "room",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "grandpa_sam",
+          "text": "Look at the whole family together in one cartoon!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "teen_maya",
+          "text": "My glasses and long hair look super sharp!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "kid_leo",
+          "text": "And I got a cool baseball cap!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "baby_mia",
+          "text": "Goo goo ga ga! Rust vector graphics rock!",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "background": "park",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "grandpa_sam",
+          "action":"walking",
+          "text": "Vanakkam Maya! Epdi irukinga? Ready for our Rust project?",
+          "expression": "happy"
+        },
+        {
+          "speaker": "teen_maya",
+          "action":"running",
+          "text": "Nalla irukken Alex! Romba super-a work aaguthu!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "kid_leo",
+          "action":"running",
+          "text": "Nalla irukken Alex! Romba super-a work aaguthu!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "baby_mia",
+           "action":"standing",
+          "text": "Goo goo ga ga! Rust vector graphics rock!",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "background": "night",
+      "show_text": true,
+      "cast": ["baby_mia", "kid_leo", "teen_maya", "grandpa_sam"],
+      "dialogue": [
+        {
+          "speaker": "grandpa_sam",
+          "text": "Look at the whole family together in one cartoon!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "teen_maya",
+          "text": "My glasses and long hair look super sharp!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "kid_leo",
+          "text": "And I got a cool baseball cap!",
+          "expression": "excited"
+        },
+        {
+          "speaker": "baby_mia",
+          "text": "Goo goo ga ga! Rust vector graphics rock!",
+          "expression": "happy"
+        }
+      ]
+    }
+  ]
+}
