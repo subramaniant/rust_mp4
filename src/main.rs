@@ -4,7 +4,6 @@ mod character;
 mod models;
 mod scene;
 
-
 use audio::prepare_timeline_and_audio;
 use canvas::load_system_font;
 use models::{read_json, Config, SampleData};
