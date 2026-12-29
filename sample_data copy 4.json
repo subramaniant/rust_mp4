@@ -1,0 +1,969 @@
+{
+  "cast": {
+    "chris": {
+      "name": "Chris Carlisle",
+      "age": "old",
+      "shirt_color": [
+        95,
+        110,
+        125
+      ],
+      "hair_color": [
+        215,
+        215,
+        220
+      ],
+      "skin_color": [
+        235,
+        195,
+        170
+      ],
+      "hair_style": "short",
+      "hat": "none",
+      "glasses": false,
+      "voice": "male"
+    },
+    "lee": {
+      "name": "Lee Chesterfield",
+      "age": "adult",
+      "shirt_color": [
+        140,
+        125,
+        100
+      ],
+      "hair_color": [
+        75,
+        55,
+        40
+      ],
+      "skin_color": [
+        230,
+        190,
+        160
+      ],
+      "hair_style": "short",
+      "hat": "none",
+      "glasses": false,
+      "voice": "male"
+    },
+    "mj": {
+      "name": "MJ",
+      "age": "adult",
+      "shirt_color": [
+        70,
+        80,
+        95
+      ],
+      "hair_color": [
+        60,
+        45,
+        35
+      ],
+      "skin_color": [
+        225,
+        185,
+        155
+      ],
+      "hair_style": "short",
+      "hat": "none",
+      "glasses": false,
+      "voice": "male"
+    },
+    "alicia": {
+      "name": "Alicia",
+      "age": "teen",
+      "shirt_color": [
+        180,
+        90,
+        75
+      ],
+      "hair_color": [
+        40,
+        30,
+        30
+      ],
+      "skin_color": [
+        210,
+        165,
+        130
+      ],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": false,
+      "voice": "female"
+    },
+    "monica": {
+      "name": "Monica",
+      "age": "teen",
+      "shirt_color": [
+        210,
+        175,
+        85
+      ],
+      "hair_color": [
+        65,
+        45,
+        35
+      ],
+      "skin_color": [
+        215,
+        170,
+        135
+      ],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": false,
+      "voice": "female"
+    },
+    "rosa": {
+      "name": "Rosa",
+      "age": "adult",
+      "shirt_color": [
+        150,
+        85,
+        110
+      ],
+      "hair_color": [
+        45,
+        35,
+        30
+      ],
+      "skin_color": [
+        205,
+        160,
+        125
+      ],
+      "hair_style": "short",
+      "hat": "none",
+      "glasses": false,
+      "voice": "female"
+    },
+    "english_man": {
+      "name": "English Man",
+      "age": "adult",
+      "shirt_color": [
+        190,
+        185,
+        165
+      ],
+      "hair_color": [
+        130,
+        110,
+        85
+      ],
+      "skin_color": [
+        240,
+        205,
+        180
+      ],
+      "hair_style": "short",
+      "hat": "none",
+      "glasses": true,
+      "voice": "male"
+    },
+    "margie": {
+      "name": "Margie Chesterfield",
+      "age": "adult",
+      "shirt_color": [
+        175,
+        120,
+        140
+      ],
+      "hair_color": [
+        160,
+        120,
+        75
+      ],
+      "skin_color": [
+        235,
+        195,
+        170
+      ],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": false,
+      "voice": "female"
+    },
+    "jim": {
+      "name": "Jim Carlisle",
+      "age": "old",
+      "shirt_color": [
+        115,
+        95,
+        75
+      ],
+      "hair_color": [
+        195,
+        195,
+        200
+      ],
+      "skin_color": [
+        230,
+        190,
+        160
+      ],
+      "hair_style": "long",
+      "hat": "none",
+      "glasses": false,
+      "voice": "male"
+    }
+  },
+  "scenes": [
+    {
+      "background": "cia_office",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "mj"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "What's that, like, a tripod?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Yeah, it came with a tripod. Okay, just say what your name is and where we are and what you do.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "My name is Chris Carlisle and we are in Santiago, Chile, and I am a big-shot in the CIA.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "walking",
+          "text": "And say where you're a veteran of.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Oh. I'm a veteran of Guatemala in 1954. Success! The Congo in 1960. Success! The Bay of Pigs in 1961. Less successful!",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "And do you like your work?",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I used to like my work. You get old. You start to question shit. Regret shit.",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "park",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Do you get moths in your place?",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Moths? Me? No. Moths? No.",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I been escorting them outside. I don't want to kill 'em, but nor do I want holes in all my stuff.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "You should get mothballs, maybe.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Sometimes I think I care more about the moths of Chile than I do about the people of Chile.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "You care about the people. It just depends which people, right?",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "background": "cia_office",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "mj"
+      ],
+      "dialogue": [
+        {
+          "speaker": "mj",
+          "action": "walking",
+          "text": "Hey Chris! I just wanted to wish you a great trip. Your Easter Island trip.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Handshakes? Alright... We'll be back in a week, man!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "mj",
+          "action": "standing",
+          "text": "What, I'm wishing you a bon voyage, you don't have to make a big thing about it!",
+          "expression": "angry"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "He just wanted to say have a nice trip, for Christ's sake! Why do you always have to be such a hard-ass?",
+          "expression": "angry"
+        }
+      ]
+    },
+    {
+      "background": "airport",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "alicia",
+        "monica"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Easter Island, boy! The heads! I hope they're going to be extraordinarily mysterious.",
+          "expression": "excited"
+        },
+        {
+          "speaker": "alicia",
+          "action": "standing",
+          "text": "It's actually called Rapa Nui. Easter Island's indigenous name is Rapa Nui.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Hey girls, can I ask you something? Do you like your new leftwing President? Well, enjoy him while you can, ladies.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "monica",
+          "action": "standing",
+          "text": "What's that supposed to mean, enjoy him while you can?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "alicia",
+          "action": "standing",
+          "text": "Who are you, the CIA?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "We are the CIA, actually. We came down here to destabilise your democracy and it's going great.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "walking",
+          "text": "We're not the CIA. How about we board the airplane, Chris?",
+          "expression": "angry"
+        }
+      ]
+    },
+    {
+      "background": "airport",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee"
+      ],
+      "dialogue": [
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "You can't keep saying that kinda stuff, man. That destabilising their democracy kinda stuff!",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "You, you're always eating. How come you never get fat?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Me? Metabolism.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I've killed people in countries you can't even spell. Czechoslovakia. Now we'll never know. Where we flying to, anyway?",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Flying to Easter Island, what are you talking about?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Oh yeah, the heads! I got distracted by the pretty girls!",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "background": "coastal_road_dusk",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "rosa"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Wow. I like the wild horses. Do you think they're wild?",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "They seem wild. They look wild.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I been thinking about writing my memoirs. Don't you think writing my memoirs will help me with that whole memory gap shit?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "How you gonna write your memoirs when you can't remember anything?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "rosa",
+          "action": "walking",
+          "text": "Senor Carlizell, you'll be staying here in No. 9, and Senor Chesterfield, in No. 10. Oh Mr Chesterfield? You've had two telephone calls from Mrs Chesterfield.",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "background": "hotel_restaurant",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "english_man"
+      ],
+      "dialogue": [
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Can we just have a nice time and go see the heads, and not say or do anything that'll reveal anything that we don't want revealed?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "We are zipping it! Um the UK, huh? You seen the big heads yet?",
+          "expression": "happy"
+        },
+        {
+          "speaker": "english_man",
+          "action": "standing",
+          "text": "They're called Moai. It's just their name.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Another with the Indigenous! We're getting it from all angles!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Yeah, well how about you both shut your mouths about the indigenous, and we'll call the big heads whatever we want.",
+          "expression": "angry"
+        }
+      ]
+    },
+    {
+      "background": "moai_quarry",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "alicia",
+        "monica"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "walking",
+          "text": "Wow, our first big heads. So I started my memoirs, but so far they're all about dinosaurs.",
+          "expression": "excited"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "They're actually called Moai. There ain't no dinosaurs in Heaven, Chris. I guarantee you.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I was hoping there'd be moths there. You know, to put in a good word.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "alicia",
+          "action": "walking",
+          "text": "You understand this is a sacred site, right?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "monica",
+          "action": "standing",
+          "text": "Why do you even come to a place like this if you're just going to make fun of it? Why?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "We just got carried away.",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "hotel_room_dusk",
+      "show_text": true,
+      "cast": [
+        "lee",
+        "margie"
+      ],
+      "dialogue": [
+        {
+          "speaker": "margie",
+          "action": "standing",
+          "text": "So how's Easter Island, bigshot? Chile wasn't far enough, huh?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "They got all these big stone heads here. They remind me of you, actually, except they're quiet.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "margie",
+          "action": "standing",
+          "text": "I think the house got broke into yesterday. How's Chris, anyway?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "He's forgetting shit. I don't think he even remembers that he asked me to kill him.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "margie",
+          "action": "standing",
+          "text": "Oh Lee! That sobered me up! So what are you gonna do?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "What can I do? I can't do nothing either way, can I? I'm just stuck.",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "hotel_restaurant",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "When we're on Easter Island next month, after we've seen all the heads, I was thinking you could take me out.",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Take you out? Can't you shoot yourself in your own head?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "You know all my Catholic shit. I don't wanna risk going to Hell at the very last second. How about Arkansas as our codeword?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Arkansas's good. Why Arkansas?",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Cos nobody ever accidentally says it, or ever thinks about it, or would ever want to go there.",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "background": "moai_quarry_night",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "walking",
+          "text": "What, they got cancer-sniffing horses on Easter Island? Are you that advanced?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Chris! The hell are you doing in my room? You scared me!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I should telephone my brother some time. I ain't spoke to him in years. He hit me with a potato one time.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "How was your night, anyway? What did you get up to?",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "walking",
+          "text": "I just drove around. Saw a horse. Saw some heads. Nothing eventful.",
+          "expression": "neutral"
+        }
+      ]
+    },
+    {
+      "background": "beach",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "monica"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "walking",
+          "text": "Sorry for being weird at the airport and at the heads. I've been a little stressed.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "monica",
+          "action": "standing",
+          "text": "Why do you lie all the time? There's not even a benefit to it! Are you dying?",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Yeah, I'm dying.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "monica",
+          "action": "standing",
+          "text": "Maybe in the time you've got left you could try not to lie so much?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "chris",
+          "action": "walking",
+          "text": "She wasn't mean. I wish she was mean. She's life. And I'm leaving it. I think I'd rather die in Venice, Italy.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "I'll book the five flights, I'll do anything you want.",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "hotel_room",
+      "show_text": true,
+      "cast": [
+        "lee",
+        "mj",
+        "margie",
+        "rosa"
+      ],
+      "dialogue": [
+        {
+          "speaker": "mj",
+          "action": "standing",
+          "text": "He ain't leaving the island, Lee. Listen to the tapes, find out where the gun's hid, do it in the morning.",
+          "expression": "angry"
+        },
+        {
+          "speaker": "margie",
+          "action": "standing",
+          "text": "Lee! Thank God! The house got burgled! There's a man in the house, Lee!",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "walking",
+          "text": "Did MJ send you? What are you looking for?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "rosa",
+          "action": "standing",
+          "text": "A tape machine and a big gun.",
+          "expression": "surprised"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Well don't you think you should go book those flights to Venice, so I don't have to kill you?",
+          "expression": "angry"
+        }
+      ]
+    },
+    {
+      "background": "bar_night",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "monica",
+        "alicia"
+      ],
+      "dialogue": [
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Listen, you're gonna think I'm crazy, but I don't think you guys should go back to Chile in September.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "monica",
+          "action": "standing",
+          "text": "Why are you saying all this?!",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "You asked me to stop lying. So I stopped lying. Don't let them ever get you in a car.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "MJ's coming in the morning. They're holding Marge and the kids.",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I just wish I could die knowing I could trust you.",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "roohotel_room_nightm",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "jim"
+      ],
+      "dialogue": [
+        {
+          "speaker": "jim",
+          "action": "standing",
+          "text": "After ten years? What do you want?",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "I'm dying, Jim. Today, I think. Same thing as Mom.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "jim",
+          "action": "standing",
+          "text": "You shouldn't've killed him, Chris. The whole country went to shit after that.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Hey, did you ever write a song about a horse? I think you should write a song about a horse.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "jim",
+          "action": "standing",
+          "text": "Where you calling from, anyway?",
+          "expression": "neutral"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Venice.",
+          "expression": "happy"
+        }
+      ]
+    },
+    {
+      "background": "coastal_road",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee",
+        "mj",
+        "monica",
+        "alicia"
+      ],
+      "dialogue": [
+        {
+          "speaker": "mj",
+          "action": "standing",
+          "text": "Listen Lee, you can go to Venice, you can do whatever you want. But your wife'll be dead by nightfall.",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Good luck with all the democracy and stuff, Monica.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "alicia",
+          "action": "walking",
+          "text": "Monica? It's me! Come! It's dangerous!",
+          "expression": "angry"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "Still got it.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "Sometimes you've got to do a terrible thing for the greater good, right?",
+          "expression": "sad"
+        }
+      ]
+    },
+    {
+      "background": "moai_quarry",
+      "show_text": true,
+      "cast": [
+        "chris",
+        "lee"
+      ],
+      "dialogue": [
+        {
+          "speaker": "lee",
+          "action": "walking",
+          "text": "You still wanna go to Venice?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "No, Easter Island kinda grew on me. I was hoping you could scatter my ashes in Monument Valley.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "We can do that. Mythic, right?",
+          "expression": "sad"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "It's a Super8 of the Kennedy thing, from the front. Maybe it'll help with the Marge thing. I think it might've been Arkansas.",
+          "expression": "happy"
+        },
+        {
+          "speaker": "lee",
+          "action": "standing",
+          "text": "I'll see you, Chris.",
+          "expression": "sad"
+        },
+        {
+          "speaker": "chris",
+          "action": "standing",
+          "text": "All I know is, all in all, I coulda killed a few less people, and I shoulda hung out with a lot more horses. That's about it.",
+          "expression": "happy"
+        }
+      ]
+    }
+  ]
+}
