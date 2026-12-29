@@ -1,59 +1,23 @@
 {
-  "cast": {
-    "alex": {
-      "name": "Alex",
-      "age": "adult",
-      "gender": "male",
-      "shirt_color": [52, 120, 210],
-      "hair_color": [55, 40, 35],
-      "hair_style": "short",
-      "hat": "cap"
-    },
-    "maya": {
-      "name": "Maya",
-      "age": "teen",
-      "gender": "female",
-      "shirt_color": [60, 175, 110],
-      "hair_color": [35, 30, 45],
-      "hair_style": "long",
-      "glasses": true
-    },
-    "grandpa_sam": {
-      "name": "Grandpa Sam",
-      "age": "old",
-      "gender": "male",
-      "shirt_color": [110, 130, 165],
-      "hair_style": "bald",
-      "hat": "tophat",
-      "glasses": true
-    }
+  "project": {
+    "name": "RustMP4Generator",
+    "version": "1.0.0"
   },
-  "scenes": [
-    {
-      "background": "park",
-      "show_text": true,
-      "cast": ["alex", "maya", "grandpa_sam"],
-      "action": "standing",
-      "dialogue": [
-        {
-          "speaker": "grandpa_sam",
-          "action": "sitting",
-          "text": "I am sitting comfortably on my chair in the park!",
-          "expression": "happy"
-        },
-        {
-          "speaker": "alex",
-          "action": "walking",
-          "text": "Look at me walking across the grass while talking!",
-          "expression": "happy"
-        },
-        {
-          "speaker": "maya",
-          "action": "running",
-          "text": "And I am running fast with swinging arms and legs!",
-          "expression": "excited"
-        }
-      ]
-    }
-  ]
+  "output": {
+    "filename": "output.mp4",
+    "format": "mp4"
+  },
+  "input": {
+    "source": "sample_data.json",
+    "directories": []
+  },
+  "settings": {
+    "quality": 0.95,
+    "duration": 8,
+    "compression": true
+  },
+  "metadata": {
+    "description": "MP4 file generator with JSON config",
+    "created": "2024-01-15"
+  }
 }
