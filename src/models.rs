@@ -35,38 +35,81 @@ pub struct SettingsConfig {
 pub struct SampleData {
     #[serde(default)]
     pub cast: HashMap<String, CharacterDef>,
-    pub scenes: Vec<SceneItem>,
+    pub scenes: Vec<Scene>,
 }
 
-#[derive(Debug, Deserialize, Clone)]
+
+#[derive(Debug, Clone, Deserialize)]
 pub struct CharacterDef {
     pub name: Option<String>,
     pub age: Option<String>,
+    pub role: Option<String>,
+    pub height: Option<serde_json::Value>,
+    pub weight: Option<serde_json::Value>,
+    pub face_shape: Option<String>,
+    pub eye_color: Option<[u8; 3]>,
     pub shirt_color: Option<[u8; 3]>,
+    pub pants_color: Option<[u8; 3]>,
     pub hair_color: Option<[u8; 3]>,
     pub skin_color: Option<[u8; 3]>,
     pub hair_style: Option<String>,
+    pub facial_hair: Option<String>,
     pub hat: Option<String>,
     pub glasses: Option<bool>,
-    #[serde(alias = "gender", alias = "sex")]
     pub voice: Option<String>,
 }
 
-#[derive(Debug, Deserialize, Clone)]
-pub struct SceneItem {
+impl CharacterDef {
+    pub fn height_factor(&self) -> f32 {
+        match &self.height {
+            Some(serde_json::Value::Number(n)) => n.as_f64().unwrap_or(1.0) as f32,
+            Some(serde_json::Value::String(s)) => match s.to_ascii_lowercase().as_str() {
+                "short" => 0.88,
+                "tall" => 1.12,
+                _ => 1.0,
+            },
+            _ => 1.0,
+        }
+        .clamp(0.75, 1.25)
+    }
+
+    pub fn weight_factor(&self) -> f32 {
+        match &self.weight {
+            Some(serde_json::Value::Number(n)) => n.as_f64().unwrap_or(1.0) as f32,
+            Some(serde_json::Value::String(s)) => match s.to_ascii_lowercase().as_str() {
+                "slim" | "thin" => 0.82,
+                "chubby" => 1.22,
+                "heavy" | "fat" => 1.38,
+                _ => 1.0,
+            },
+            _ => 1.0,
+        }
+        .clamp(0.75, 1.48)
+    }
+}
+
+
+#[derive(Debug, Clone, Deserialize)]
+pub struct Scene {
     #[serde(default)]
     pub start: f32,
     #[serde(default)]
     pub end: f32,
+    pub title: Option<String>,
+    pub subtitle: Option<String>,
     pub background: Option<String>,
+    pub weather: Option<String>,
     pub show_text: Option<bool>,
     pub action: Option<String>,
+    pub shot: Option<String>,
+    pub facing: Option<String>,
     #[serde(default)]
     pub cast: Vec<String>,
+    #[serde(default)]
     pub dialogue: Vec<DialogueLine>,
 }
 
-#[derive(Debug, Deserialize, Clone)]
+#[derive(Debug, Clone, Deserialize)]
 pub struct DialogueLine {
     pub speaker: String,
     #[serde(default)]
@@ -76,7 +119,9 @@ pub struct DialogueLine {
     pub text: String,
     pub expression: Option<String>,
     pub action: Option<String>,
-    #[serde(skip)]
+    pub shot: Option<String>,
+    pub facing: Option<String>,
+    #[serde(default)]
     pub mouth_envelope: Vec<f32>,
 }
 

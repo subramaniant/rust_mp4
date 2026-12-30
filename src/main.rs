@@ -8,18 +8,31 @@ use audio::prepare_timeline_and_audio;
 use canvas::load_system_font;
 use models::{read_json, Config, SampleData};
 use rayon::prelude::*;
-use scene::{render_frame, HEIGHT, WIDTH};
+use scene::{render_frame_sized, HEIGHT, WIDTH};
 use std::fs;
 use std::io::Write;
 use std::path::Path;
 use std::process::{Command, Stdio};
+use std::time::Instant;
 
 const FPS: usize = 30;
 
 fn main() {
-    let config_path = std::env::args()
-        .nth(1)
+    let args: Vec<String> = std::env::args().skip(1).collect();
+    let is_vertical = args
+        .iter()
+        .any(|a| a == "--vertical" || a == "-v" || a == "--shorts");
+    let config_path = args
+        .iter()
+        .find(|a| !a.starts_with('-'))
+        .cloned()
         .unwrap_or_else(|| "config.json".to_string());
+
+    let (out_w, out_h) = if is_vertical {
+        (720, 1280)
+    } else {
+        (WIDTH, HEIGHT)
+    };
 
     let config: Config = match read_json(&config_path) {
         Ok(cfg) => cfg,
@@ -85,9 +98,17 @@ fn main() {
         let _ = fs::write(&metadata_path, json);
     }
 
-    println!("Streaming {total_frames} frames ({duration_secs:.2}s) to ffmpeg...");
+    let mode_label = if is_vertical {
+        "9:16 Vertical Shorts"
+    } else {
+        "16:9 Landscape"
+    };
+    println!(
+        "Streaming {total_frames} frames ({duration_secs:.2}s, {out_w}x{out_h} {mode_label}) to ffmpeg (CPU libx264)..."
+    );
+    let render_start = Instant::now();
 
-    let size_arg = format!("{WIDTH}x{HEIGHT}");
+    let size_arg = format!("{out_w}x{out_h}");
     let fps_arg = FPS.to_string();
     let mut ffmpeg_cmd = Command::new("ffmpeg");
     ffmpeg_cmd.args([
@@ -110,7 +131,11 @@ fn main() {
             "-c:v",
             "libx264",
             "-preset",
-            "ultrafast",
+            "veryfast",
+            "-tune",
+            "animation",
+            "-crf",
+            "22",
             "-pix_fmt",
             "yuv420p",
             "-c:a",
@@ -124,7 +149,11 @@ fn main() {
             "-c:v",
             "libx264",
             "-preset",
-            "ultrafast",
+            "veryfast",
+            "-tune",
+            "animation",
+            "-crf",
+            "22",
             "-pix_fmt",
             "yuv420p",
         ]);
@@ -138,12 +167,12 @@ fn main() {
 
     {
         let mut stdin = child.stdin.take().expect("Failed to open ffmpeg stdin");
-        let chunk_size = 15;
+        let chunk_size = 60;
         'stream: for start in (0..total_frames).step_by(chunk_size) {
             let end = (start + chunk_size).min(total_frames);
             let batch: Vec<Vec<u8>> = (start..end)
                 .into_par_iter()
-                .map(|idx| render_frame(idx, FPS, &sample_data, font.as_ref()))
+                .map(|idx| render_frame_sized(idx, FPS, &sample_data, font.as_ref(), out_w, out_h))
                 .collect();
             for frame in &batch {
                 if let Err(e) = stdin.write_all(frame) {
@@ -153,7 +182,14 @@ fn main() {
                     panic!("Failed to write frame to ffmpeg: {e}");
                 }
             }
+
+            let pct = (end * 100) / total_frames.max(1);
+            let elapsed = render_start.elapsed().as_secs_f32().max(0.01);
+            let render_fps = end as f32 / elapsed;
+            print!("\rRendering: {pct}% ({end}/{total_frames} frames @ {render_fps:.1} fps)   ");
+            let _ = std::io::stdout().flush();
         }
+        println!();
     }
 
     let status = child.wait().expect("Failed waiting on ffmpeg");
@@ -163,9 +199,10 @@ fn main() {
 
     if status.success() {
         println!(
-            "Created {} ({duration_secs:.2}s, {} scenes)!",
+            "Created {} ({duration_secs:.2}s, {out_w}x{out_h}, {} scenes) in {:.1}s!",
             video_path.display(),
-            sample_data.scenes.len()
+            sample_data.scenes.len(),
+            render_start.elapsed().as_secs_f32()
         );
     } else {
         eprintln!("ffmpeg exited with status: {status}");

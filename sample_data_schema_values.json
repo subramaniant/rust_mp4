@@ -2,32 +2,46 @@
   "cast": {
     "<character_id>": {
       "name": "<string> (optional, defaults to <character_id>)",
-      "age": "baby|toddler|kid|child|teen|teenager|adult|old|senior|elder (default: adult)",
-      "shirt_color": "[R, G, B] 0-255 (default: [80, 130, 210])",
-      "hair_color": "[R, G, B] 0-255 (default: [55, 40, 35])",
-      "skin_color": "[R, G, B] 0-255 (default: [242, 195, 158])",
-      "hair_style": "short|long|bald|bun|spiky (default: short)",
-      "hat": "none|cap|beanie|tophat (default: none)",
-      "glasses": "true|false (default: false)",
-      "voice": "male|female (aliases: gender, sex; default: alternates by speaker index)"
+      "age": "baby|toddler|kid|child|teen|teenager|adult|old|senior|elder (optional, default: adult)",
+      "role": "officer|police|soldier|agent|conductor|guard (optional; overrides age/gender archetype with uniform badge, tie & peaked cap)",
+      "height": "<number 0.75-1.25> | \"short\" | \"average\" | \"tall\" (optional, default: 1.0)",
+      "weight": "<number 0.75-1.48> | \"slim\" | \"thin\" | \"average\" | \"chubby\" | \"heavy\" | \"fat\" (optional, default: 1.0)",
+      "face_shape": "round|oval|square|chubby (optional, default: round)",
+      "eye_color": "[R, G, B] 0-255 (optional, default: [55, 85, 130])",
+      "shirt_color": "[R, G, B] 0-255 (optional, default: [80, 130, 210])",
+      "pants_color": "[R, G, B] 0-255 (optional, default: [55, 65, 85])",
+      "hair_color": "[R, G, B] 0-255 (optional, default: [55, 40, 35])",
+      "skin_color": "[R, G, B] 0-255 (optional, default: [242, 195, 158])",
+      "hair_style": "short|long|bald|bun|spiky (optional, default: short)",
+      "facial_hair": "none|mustache|beard|stubble (optional, default: none)",
+      "hat": "none|cap|beanie|tophat (optional, default: none)",
+      "glasses": "true|false (optional, default: false)",
+      "voice": "male|female (aliases: gender, sex; optional, default: alternates by speaker index; combined with age=\"kid\" selects GirlCharacter vs BoyCharacter)"
     }
   },
   "scenes": [
     {
       "start": "<number seconds> (optional, default: 0.0 / auto-calculated sequentially)",
-      "end": "<number seconds> (optional, default: 0.0 / auto-calculated from dialogue)",
-      "background": "moai_quarry|moai_quarry_night|beach|coastal_road|coastal_road_dusk|airplane|airport|cia_office|hotel_restaurant|bar_night|park|night|hotel_room|hotel_room_dusk|hotel_room_night (default: room; substring-matched keywords: moai/quarry, beach, road, airplane/plane, airport, cia/office, restaurant/bar, exact: park, night; modifiers: night, dusk/sunset)",
-      "show_text": "true|false (default: true; false shows animated wave bubble)",
-      "action": "standing|walking|walk|running|run|sitting|sit|seating|seat|pointing|point|filming|camera|recording|waving|wave|smoking|smoke|aiming|gun|shooting (optional, default: standing; sets scene default for all cast)",
+      "end": "<number seconds> (optional, default: 0.0 / auto-calculated from dialogue, or 2.0s if dialogue is empty)",
+      "title": "<string> (optional; if present, renders a full-screen opening/closing title card instead of characters)",
+      "subtitle": "<string> (optional; smaller text displayed beneath title on title cards)",
+      "background": "moai_quarry|moai_quarry_night|beach|coastal_road|coastal_road_dusk|airplane|airport|cia_office|hotel_restaurant|bar_night|park|night|hotel_room|hotel_room_dusk|hotel_room_night|train|tram|subway|station|street|street_night|bridge|ledge (optional, default: room; substring keywords: moai/quarry, beach, road, airplane/plane, airport, cia/office, restaurant/bar, train/tram/subway, station, street/bridge/ledge; exact: park, night; modifiers: night, dusk/sunset)",
+      "weather": "none|rain|snow (optional, default: none; renders animated precipitation overlay)",
+      "show_text": "true|false (optional, default: true; false shows animated wave bubble)",
+      "action": "standing|walking|walk|running|run|sitting|sit|seating|seat|pointing|point|filming|camera|recording|waving|wave|smoking|smoke|aiming|gun|shooting|reading|book|phone|calling|call (optional, default: standing; sets scene default pose for all cast)",
+      "shot": "wide|medium|med|mid|closeup|close|cu (optional, default: wide; sets scene default camera framing)",
+      "facing": "left|right (optional; overrides automatic speaker/listener gaze direction for the scene)",
       "cast": "[\"<character_id>\", ...] (optional, default: unique dialogue speakers, or all cast keys if dialogue is empty)",
       "dialogue": [
         {
           "speaker": "<character_id> (required, case-insensitive match to top-level cast key)",
           "start": "<number seconds> (optional, default: 0.0 / auto-calculated from TTS)",
           "end": "<number seconds> (optional, default: 0.0 / auto-calculated from TTS duration)",
-          "text": "<string> (required, spoken text and speech bubble content)",
+          "text": "<string> (required, spoken text and speech bubble content; supports Tanglish phonetic mapping)",
           "expression": "neutral|happy|excited|angry|sad|surprised (optional, default: neutral; drives facial animation and TTS rate/volume/pitch/gain/pause)",
-          "action": "standing|walking|walk|running|run|sitting|sit|seating|seat|pointing|point|filming|camera|recording|waving|wave|smoking|smoke|aiming|gun|shooting (optional, overrides scene action while speaking)"
+          "action": "standing|walking|walk|running|run|sitting|sit|seating|seat|pointing|point|filming|camera|recording|waving|wave|smoking|smoke|aiming|gun|shooting|reading|book|phone|calling|call (optional, overrides scene action while speaking)",
+          "shot": "wide|medium|med|mid|closeup|close|cu (optional, overrides scene camera framing with smooth 0.35s zoom/pan while speaking)",
+          "facing": "left|right (optional, overrides speaker facing direction while speaking)"
         }
       ]
     }

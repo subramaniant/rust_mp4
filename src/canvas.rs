@@ -163,6 +163,41 @@ impl VectorCanvas {
         }
     }
 
+        pub fn fill_trapezoid(
+        &mut self,
+        top_center: (f32, f32),
+        top_width: f32,
+        bottom_width: f32,
+        height: f32,
+        fill_color: [u8; 3],
+        outline: Option<([u8; 3], f32)>,
+    ) {
+        let (cx, top_y) = top_center;
+        let bot_y = top_y + height;
+        let half_top = top_width * 0.5;
+        let half_bot = bottom_width * 0.5;
+
+        let mut pb = PathBuilder::new();
+        pb.move_to(cx - half_top, top_y);
+        pb.line_to(cx + half_top, top_y);
+        pb.line_to(cx + half_bot, bot_y);
+        pb.line_to(cx - half_bot, bot_y);
+        pb.close();
+
+        if let Some(path) = pb.finish() {
+            let paint = Self::make_paint(fill_color, 255);
+            self.pixmap
+                .fill_path(&path, &paint, FillRule::Winding, Transform::identity(), None);
+            if let Some((stroke_col, stroke_w)) = outline {
+                let stroke_paint = Self::make_paint(stroke_col, 255);
+                let stroke = Self::make_stroke(stroke_w);
+                self.pixmap
+                    .stroke_path(&path, &stroke_paint, &stroke, Transform::identity(), None);
+            }
+        }
+    }
+
+
     pub fn draw_line(&mut self, x1: f32, y1: f32, x2: f32, y2: f32, width: f32, color: [u8; 3]) {
         let mut pb = PathBuilder::new();
         pb.move_to(x1, y1);
